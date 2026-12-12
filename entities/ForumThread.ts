@@ -1,10 +1,11 @@
+/* eslint-disable indent */
 import { Collection } from '@mikro-orm/core';
 import { Entity, PrimaryKey, Property, ManyToOne, OneToMany } from '@mikro-orm/decorators/es';
 import { Character, Forum, ForumPost } from '../SchemaExports.js';
 
 @Entity()
 export class ForumThread {
-    @PrimaryKey({ unique: true, type: 'number' })
+    @PrimaryKey({ unique: true, type: 'number', autoincrement: true })
     id!: number;
 
     @Property({ type: 'number' })

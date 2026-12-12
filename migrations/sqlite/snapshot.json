@@ -6,7 +6,7 @@
       "columns": {
         "character_limit": {
           "name": "character_limit",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -32,7 +32,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "current_timestamp()",
+          "default": "current_timestamp",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -40,25 +40,25 @@
         },
         "email": {
           "name": "email",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -83,7 +83,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -91,20 +91,20 @@
         },
         "oauth": {
           "name": "oauth",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         }
       },
       "indexes": [
@@ -114,7 +114,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -129,11 +129,11 @@
       "columns": {
         "account_id": {
           "name": "account_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
           "length": null,
           "precision": null,
@@ -155,7 +155,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -172,7 +172,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -180,8 +180,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -206,7 +206,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -223,7 +223,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -231,20 +231,20 @@
         },
         "password": {
           "name": "password",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "password_updated": {
           "name": "password_updated",
@@ -257,7 +257,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -265,7 +265,7 @@
         },
         "post_count": {
           "name": "post_count",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -291,7 +291,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "current_timestamp()",
+          "default": "current_timestamp",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -299,20 +299,20 @@
         },
         "registration_ip": {
           "name": "registration_ip",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "signature": {
           "name": "signature",
@@ -325,7 +325,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -333,7 +333,7 @@
         },
         "staffmodlevel": {
           "name": "staffmodlevel",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -350,33 +350,23 @@
         },
         "username": {
           "name": "username",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": true,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "id"
-          ],
-          "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "account_id"
@@ -396,6 +386,16 @@
           "keyName": "character_username_unique",
           "primary": false,
           "unique": true
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -411,8 +411,7 @@
             "id"
           ],
           "referencedTableName": "account",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "deleteRule": "set null"
         }
       },
       "comment": null
@@ -422,12 +421,12 @@
       "columns": {
         "character_id": {
           "name": "character_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
-          "unique": false,
+          "unique": true,
           "length": null,
           "precision": null,
           "scale": null,
@@ -439,37 +438,37 @@
         },
         "logged_in": {
           "name": "logged_in",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
-          "default": null,
+          "precision": null,
+          "scale": null,
+          "default": "0",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "logged_out": {
           "name": "logged_out",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
-          "default": null,
+          "precision": null,
+          "scale": null,
+          "default": "0",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "login_time": {
           "name": "login_time",
@@ -477,7 +476,7 @@
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
           "length": null,
           "precision": null,
@@ -494,7 +493,7 @@
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
           "length": null,
           "precision": null,
@@ -510,13 +509,13 @@
           "type": "text",
           "unsigned": false,
           "autoincrement": false,
-          "primary": false,
+          "primary": true,
           "nullable": false,
           "unique": false,
           "length": null,
           "precision": null,
           "scale": null,
-          "default": null,
+          "default": "'main'",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -530,7 +529,18 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "character_login_character_id_unique",
+          "primary": false,
+          "unique": true
+        },
+        {
+          "columnNames": [
+            "character_id",
+            "profile"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -547,9 +557,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "cascade",
-          "deleteRule": "cascade"
+          "referencedTableName": "character"
         }
       },
       "comment": null
@@ -559,8 +567,8 @@
       "columns": {
         "category_id": {
           "name": "category_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -576,7 +584,7 @@
         },
         "code": {
           "name": "code",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -619,7 +627,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -627,25 +635,25 @@
         },
         "icon": {
           "name": "icon",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -670,7 +678,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -678,24 +686,24 @@
         },
         "name": {
           "name": "name",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "sort_order": {
           "name": "sort_order",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -714,16 +722,6 @@
       "indexes": [
         {
           "columnNames": [
-            "id"
-          ],
-          "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
-        {
-          "columnNames": [
             "category_id"
           ],
           "composite": false,
@@ -731,6 +729,16 @@
           "keyName": "forum_category_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -745,9 +753,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "forum_category",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "forum_category"
         }
       },
       "comment": null
@@ -757,8 +763,8 @@
       "columns": {
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -774,24 +780,24 @@
         },
         "name": {
           "name": "name",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "sort_order": {
           "name": "sort_order",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -814,7 +820,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -829,42 +835,42 @@
       "columns": {
         "deletable": {
           "name": "deletable",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "true",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "display_string": {
           "name": "display_string",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -880,7 +886,7 @@
         },
         "max_post_chars": {
           "name": "max_post_chars",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -897,7 +903,7 @@
         },
         "max_title_chars": {
           "name": "max_title_chars",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -914,20 +920,20 @@
         },
         "name": {
           "name": "name",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "permissions": {
           "name": "permissions",
@@ -940,7 +946,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "0",
+          "default": "'0'",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -948,24 +954,24 @@
         },
         "post_decoration_class": {
           "name": "post_decoration_class",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "sort_order": {
           "name": "sort_order",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -988,7 +994,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -1003,8 +1009,8 @@
       "columns": {
         "character_id": {
           "name": "character_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -1020,8 +1026,8 @@
         },
         "forum_group_id": {
           "name": "forum_group_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -1037,17 +1043,6 @@
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "forum_group_id",
-            "character_id"
-          ],
-          "composite": true,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "character_id"
@@ -1067,6 +1062,17 @@
           "keyName": "forum_group_characters_forum_group_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "forum_group_id",
+            "character_id"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -1106,42 +1112,42 @@
       "columns": {
         "can_create_thread": {
           "name": "can_create_thread",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "true",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "can_view": {
           "name": "can_view",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "true",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "forum_id": {
           "name": "forum_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -1157,8 +1163,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -1174,25 +1180,25 @@
         },
         "is_public": {
           "name": "is_public",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "user_group_id": {
           "name": "user_group_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -1200,7 +1206,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1208,16 +1214,6 @@
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "id"
-          ],
-          "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "forum_id"
@@ -1237,6 +1233,16 @@
           "keyName": "forum_permission_user_group_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -1251,9 +1257,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "forum",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "forum"
         },
         "forum_permission_user_group_id_foreign": {
           "columnNames": [
@@ -1265,7 +1269,6 @@
             "id"
           ],
           "referencedTableName": "forum_group",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         }
       },
@@ -1276,8 +1279,8 @@
       "columns": {
         "author_id": {
           "name": "author_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -1293,7 +1296,7 @@
         },
         "code": {
           "name": "code",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -1344,20 +1347,20 @@
         },
         "display_string": {
           "name": "display_string",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "hidden_at": {
           "name": "hidden_at",
@@ -1370,7 +1373,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1378,8 +1381,8 @@
         },
         "hidden_by_id": {
           "name": "hidden_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -1387,7 +1390,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1395,8 +1398,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -1412,7 +1415,7 @@
         },
         "is_hidden": {
           "name": "is_hidden",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -1429,8 +1432,8 @@
         },
         "last_edit_by_id": {
           "name": "last_edit_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -1438,7 +1441,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1455,7 +1458,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1463,25 +1466,25 @@
         },
         "post_decoration_class": {
           "name": "post_decoration_class",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "thread_id": {
           "name": "thread_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -1497,16 +1500,6 @@
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "id"
-          ],
-          "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "author_id"
@@ -1546,6 +1539,16 @@
           "keyName": "forum_post_thread_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -1560,9 +1563,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "forum_post_hidden_by_id_foreign": {
           "columnNames": [
@@ -1574,7 +1575,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "forum_post_last_edit_by_id_foreign": {
@@ -1587,7 +1587,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "forum_post_thread_id_foreign": {
@@ -1599,9 +1598,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "forum_thread",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "forum_thread"
         }
       },
       "comment": null
@@ -1611,8 +1608,8 @@
       "columns": {
         "character_id": {
           "name": "character_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -1628,8 +1625,8 @@
         },
         "forum_post_id": {
           "name": "forum_post_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -1645,17 +1642,6 @@
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "forum_post_id",
-            "character_id"
-          ],
-          "composite": true,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "character_id"
@@ -1675,6 +1661,17 @@
           "keyName": "forum_post_highlighted_by_forum_post_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "forum_post_id",
+            "character_id"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -1714,8 +1711,8 @@
       "columns": {
         "author_id": {
           "name": "author_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -1731,24 +1728,24 @@
         },
         "auto_hide": {
           "name": "auto_hide",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "bump_count": {
           "name": "bump_count",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -1765,7 +1762,7 @@
         },
         "code": {
           "name": "code",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -1799,20 +1796,20 @@
         },
         "dormant": {
           "name": "dormant",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "escalated_at": {
           "name": "escalated_at",
@@ -1825,7 +1822,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1833,8 +1830,8 @@
         },
         "escalated_by_id": {
           "name": "escalated_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -1842,7 +1839,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1850,25 +1847,25 @@
         },
         "escalation_reason": {
           "name": "escalation_reason",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "forum_id": {
           "name": "forum_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -1893,7 +1890,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1901,8 +1898,8 @@
         },
         "hidden_by_id": {
           "name": "hidden_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -1910,7 +1907,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -1918,8 +1915,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -1935,24 +1932,24 @@
         },
         "is_escalated": {
           "name": "is_escalated",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "is_hidden": {
           "name": "is_hidden",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -1969,54 +1966,54 @@
         },
         "is_locked": {
           "name": "is_locked",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "is_moved": {
           "name": "is_moved",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "is_sticky": {
           "name": "is_sticky",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "last_bump_at": {
           "name": "last_bump_at",
@@ -2054,8 +2051,8 @@
         },
         "last_post_by_id": {
           "name": "last_post_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -2080,7 +2077,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2088,8 +2085,8 @@
         },
         "moved_by_id": {
           "name": "moved_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -2097,7 +2094,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2105,33 +2102,23 @@
         },
         "title": {
           "name": "title",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         }
       },
       "indexes": [
-        {
-          "columnNames": [
-            "id"
-          ],
-          "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
         {
           "columnNames": [
             "author_id"
@@ -2191,6 +2178,16 @@
           "keyName": "forum_thread_moved_by_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -2205,9 +2202,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "forum_thread_escalated_by_id_foreign": {
           "columnNames": [
@@ -2219,7 +2214,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "forum_thread_forum_id_foreign": {
@@ -2231,9 +2225,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "forum",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "forum"
         },
         "forum_thread_hidden_by_id_foreign": {
           "columnNames": [
@@ -2245,7 +2237,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "forum_thread_last_post_by_id_foreign": {
@@ -2257,9 +2248,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "forum_thread_moved_by_id_foreign": {
           "columnNames": [
@@ -2271,10 +2260,677 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         }
       },
+      "comment": null
+    },
+    {
+      "name": "friend_list",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "created": {
+          "name": "created",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "current_timestamp",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        },
+        "friend_id": {
+          "name": "friend_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "friend_list_character_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "friend_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "friend_list_friend_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "character_id",
+            "friend_id",
+            "profile"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "friend_list_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "friend_list_character_id_foreign",
+          "localTableName": "friend_list",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        },
+        "friend_list_friend_id_foreign": {
+          "columnNames": [
+            "friend_id"
+          ],
+          "constraintName": "friend_list_friend_id_foreign",
+          "localTableName": "friend_list",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "hiscore",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "date": {
+          "name": "date",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "current_timestamp",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        },
+        "level": {
+          "name": "level",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "type": {
+          "name": "type",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "value": {
+          "name": "value",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "hiscore_character_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "character_id",
+            "profile",
+            "type"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "hiscore_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "hiscore_character_id_foreign",
+          "localTableName": "hiscore",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "hiscore_large",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "date": {
+          "name": "date",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "current_timestamp",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        },
+        "level": {
+          "name": "level",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "type": {
+          "name": "type",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "value": {
+          "name": "value",
+          "type": "bigint",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "bigint"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "hiscore_large_character_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "character_id",
+            "profile",
+            "type"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "hiscore_large_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "hiscore_large_character_id_foreign",
+          "localTableName": "hiscore_large",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "ignore_list",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "created": {
+          "name": "created",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "current_timestamp",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "value": {
+          "name": "value",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "ignore_list_character_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "character_id",
+            "value",
+            "profile"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "ignore_list_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "ignore_list_character_id_foreign",
+          "localTableName": "ignore_list",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "input_report",
+      "columns": {
+        "data": {
+          "name": "data",
+          "type": "blob",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "blob"
+        },
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "session_uuid": {
+          "name": "session_uuid",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {},
+      "comment": null
+    },
+    {
+      "name": "ip_ban",
+      "columns": {
+        "ip": {
+          "name": "ip",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "ip"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {},
       "comment": null
     },
     {
@@ -2282,8 +2938,8 @@
       "columns": {
         "article_id": {
           "name": "article_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -2321,20 +2977,20 @@
             "article_id"
           ],
           "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
+          "constraint": false,
+          "keyName": "kbase_article_article_id_index",
+          "primary": false,
+          "unique": false
         },
         {
           "columnNames": [
             "article_id"
           ],
           "composite": false,
-          "constraint": false,
-          "keyName": "kbase_article_article_id_index",
-          "primary": false,
-          "unique": false
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -2361,25 +3017,25 @@
       "columns": {
         "auto_sort": {
           "name": "auto_sort",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "cat_id": {
           "name": "cat_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -2400,20 +3056,20 @@
             "cat_id"
           ],
           "composite": false,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
+          "constraint": false,
+          "keyName": "kbase_category_cat_id_index",
+          "primary": false,
+          "unique": false
         },
         {
           "columnNames": [
             "cat_id"
           ],
           "composite": false,
-          "constraint": false,
-          "keyName": "kbase_category_cat_id_index",
-          "primary": false,
-          "unique": false
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
@@ -2440,20 +3096,20 @@
       "columns": {
         "display_image": {
           "name": "display_image",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "display_size": {
           "name": "display_size",
@@ -2466,7 +3122,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2483,7 +3139,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2491,8 +3147,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -2508,20 +3164,20 @@
         },
         "title": {
           "name": "title",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "type": {
           "name": "type",
@@ -2548,7 +3204,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -2563,8 +3219,8 @@
       "columns": {
         "child_id": {
           "name": "child_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -2580,8 +3236,8 @@
         },
         "parent_id": {
           "name": "parent_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -2597,7 +3253,7 @@
         },
         "sort_pos": {
           "name": "sort_pos",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -2606,7 +3262,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2621,7 +3277,7 @@
           ],
           "composite": true,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -2636,8 +3292,8 @@
       "columns": {
         "item_id": {
           "name": "item_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
@@ -2653,20 +3309,20 @@
         },
         "referrer": {
           "name": "referrer",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": true,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "views": {
           "name": "views",
@@ -2694,7 +3350,7 @@
           ],
           "composite": true,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -2709,7 +3365,7 @@
       "columns": {
         "category": {
           "name": "category",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -2769,7 +3425,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -2777,25 +3433,25 @@
         },
         "icon": {
           "name": "icon",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -2811,37 +3467,37 @@
         },
         "slug": {
           "name": "slug",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
-          "precision": null,
-          "scale": null,
-          "default": "'NULL'",
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "string"
-        },
-        "title": {
-          "name": "title",
-          "type": "varchar(255)",
-          "unsigned": false,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": false,
-          "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
+        },
+        "title": {
+          "name": "title",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
         },
         "updated": {
           "name": "updated",
@@ -2868,7 +3524,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         }
@@ -2883,58 +3539,24 @@
       "columns": {
         "appeal_id": {
           "name": "appeal_id",
-          "type": "int",
-          "unsigned": true,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": true,
-          "unique": false,
-          "length": null,
-          "precision": null,
-          "scale": null,
-          "default": "NULL",
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "integer"
-        },
-        "appeal_offence_id": {
-          "name": "appeal_offence_id",
-          "type": "bigint",
-          "unsigned": true,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": true,
-          "unique": false,
-          "length": null,
-          "precision": null,
-          "scale": null,
-          "default": "NULL",
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "bigint"
-        },
-        "appeal_offence_ip": {
-          "name": "appeal_offence_ip",
-          "type": "varchar(255)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "integer"
         },
         "blackmarks": {
           "name": "blackmarks",
-          "type": "float",
+          "type": "real",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -2947,12 +3569,12 @@
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "float"
+          "mappedType": "unknown"
         },
         "character_id": {
           "name": "character_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -2985,8 +3607,8 @@
         },
         "created_by_id": {
           "name": "created_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -3002,7 +3624,7 @@
         },
         "date": {
           "name": "date",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3028,7 +3650,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3045,7 +3667,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3053,29 +3675,29 @@
         },
         "hide_evidence": {
           "name": "hide_evidence",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "id": {
           "name": "id",
           "type": "bigint",
-          "unsigned": true,
-          "autoincrement": false,
+          "unsigned": false,
+          "autoincrement": true,
           "primary": true,
           "nullable": false,
-          "unique": true,
+          "unique": false,
           "length": null,
           "precision": null,
           "scale": null,
@@ -3087,24 +3709,24 @@
         },
         "ip": {
           "name": "ip",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
-          "primary": true,
+          "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "module": {
           "name": "module",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3130,7 +3752,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3138,7 +3760,7 @@
         },
         "penalty_type": {
           "name": "penalty_type",
-          "type": "tinyint",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3147,15 +3769,15 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "tinyint"
+          "mappedType": "integer"
         },
         "status": {
           "name": "status",
-          "type": "smallint",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3168,11 +3790,11 @@
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "smallint"
+          "mappedType": "integer"
         },
         "type": {
           "name": "type",
-          "type": "smallint",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3185,30 +3807,17 @@
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "smallint"
+          "mappedType": "integer"
         }
       },
       "indexes": [
         {
           "columnNames": [
-            "id",
-            "ip"
+            "appeal_id"
           ],
-          "composite": true,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
-        {
-          "columnNames": [
-            "appeal_id",
-            "appeal_offence_id",
-            "appeal_offence_ip"
-          ],
-          "composite": true,
+          "composite": false,
           "constraint": false,
-          "keyName": "offence_appeal_id_appeal_offence_id_appeal_offence_ip_index",
+          "keyName": "offence_appeal_id_index",
           "primary": false,
           "unique": false
         },
@@ -3238,29 +3847,24 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "offence_id_unique",
-          "primary": false,
+          "keyName": "primary",
+          "primary": true,
           "unique": true
         }
       ],
       "checks": [],
       "triggers": [],
       "foreignKeys": {
-        "offence_appeal_id_appeal_offence_id_appeal_offence_ip_foreign": {
+        "offence_appeal_id_foreign": {
           "columnNames": [
-            "appeal_id",
-            "appeal_offence_id",
-            "appeal_offence_ip"
+            "appeal_id"
           ],
-          "constraintName": "offence_appeal_id_appeal_offence_id_appeal_offence_ip_foreign",
+          "constraintName": "offence_appeal_id_foreign",
           "localTableName": "offence",
           "referencedColumnNames": [
-            "id",
-            "offence_id",
-            "offence_ip"
+            "id"
           ],
           "referencedTableName": "offence_appeal",
-          "updateRule": "cascade",
           "deleteRule": "set null"
         },
         "offence_character_id_foreign": {
@@ -3272,9 +3876,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "offence_created_by_id_foreign": {
           "columnNames": [
@@ -3285,9 +3887,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         }
       },
       "comment": null
@@ -3323,7 +3923,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3348,12 +3948,12 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
-          "autoincrement": false,
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
           "primary": true,
           "nullable": false,
-          "unique": true,
+          "unique": false,
           "length": null,
           "precision": null,
           "scale": null,
@@ -3366,9 +3966,9 @@
         "offence_id": {
           "name": "offence_id",
           "type": "bigint",
-          "unsigned": true,
+          "unsigned": false,
           "autoincrement": false,
-          "primary": true,
+          "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
@@ -3380,26 +3980,9 @@
           "enumItems": [],
           "mappedType": "bigint"
         },
-        "offence_ip": {
-          "name": "offence_ip",
-          "type": "varchar(255)",
-          "unsigned": false,
-          "autoincrement": false,
-          "primary": true,
-          "nullable": false,
-          "unique": false,
-          "length": 255,
-          "precision": null,
-          "scale": null,
-          "default": null,
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "string"
-        },
         "status": {
           "name": "status",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -3418,15 +4001,13 @@
       "indexes": [
         {
           "columnNames": [
-            "id",
-            "offence_id",
-            "offence_ip"
+            "offence_id"
           ],
-          "composite": true,
-          "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
+          "composite": false,
+          "constraint": false,
+          "keyName": "offence_appeal_offence_id_index",
+          "primary": false,
+          "unique": false
         },
         {
           "columnNames": [
@@ -3434,39 +4015,24 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "offence_appeal_id_unique",
-          "primary": false,
+          "keyName": "primary",
+          "primary": true,
           "unique": true
-        },
-        {
-          "columnNames": [
-            "offence_id",
-            "offence_ip"
-          ],
-          "composite": true,
-          "constraint": false,
-          "keyName": "offence_appeal_offence_id_offence_ip_index",
-          "primary": false,
-          "unique": false
         }
       ],
       "checks": [],
       "triggers": [],
       "foreignKeys": {
-        "offence_appeal_offence_id_offence_ip_foreign": {
+        "offence_appeal_offence_id_foreign": {
           "columnNames": [
-            "offence_id",
-            "offence_ip"
+            "offence_id"
           ],
-          "constraintName": "offence_appeal_offence_id_offence_ip_foreign",
+          "constraintName": "offence_appeal_offence_id_foreign",
           "localTableName": "offence_appeal",
           "referencedColumnNames": [
-            "id",
-            "ip"
+            "id"
           ],
-          "referencedTableName": "offence",
-          "updateRule": "cascade",
-          "deleteRule": "restrict"
+          "referencedTableName": "offence"
         }
       },
       "comment": null
@@ -3474,6 +4040,23 @@
     {
       "name": "offence_report",
       "columns": {
+        "coord": {
+          "name": "coord",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
         "datetime": {
           "name": "datetime",
           "type": "datetime",
@@ -3485,7 +4068,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "current_timestamp()",
+          "default": "current_timestamp",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3493,61 +4076,10 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
-          "nullable": false,
-          "unique": false,
-          "length": null,
-          "precision": null,
-          "scale": null,
-          "default": null,
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "integer"
-        },
-        "loc_x": {
-          "name": "loc_x",
-          "type": "int",
-          "unsigned": false,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": false,
-          "unique": false,
-          "length": null,
-          "precision": null,
-          "scale": null,
-          "default": null,
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "integer"
-        },
-        "loc_y": {
-          "name": "loc_y",
-          "type": "int",
-          "unsigned": false,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": false,
-          "unique": false,
-          "length": null,
-          "precision": null,
-          "scale": null,
-          "default": null,
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "integer"
-        },
-        "loc_z": {
-          "name": "loc_z",
-          "type": "int",
-          "unsigned": false,
-          "autoincrement": false,
-          "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
@@ -3562,7 +4094,7 @@
         "offence_id": {
           "name": "offence_id",
           "type": "bigint",
-          "unsigned": true,
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -3570,36 +4102,19 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
           "mappedType": "bigint"
         },
-        "offence_ip": {
-          "name": "offence_ip",
-          "type": "varchar(255)",
+        "offender_id": {
+          "name": "offender_id",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
-          "unique": false,
-          "length": 255,
-          "precision": null,
-          "scale": null,
-          "default": "'NULL'",
-          "comment": null,
-          "collation": null,
-          "enumItems": [],
-          "mappedType": "string"
-        },
-        "offender_id": {
-          "name": "offender_id",
-          "type": "int",
-          "unsigned": true,
-          "autoincrement": false,
-          "primary": false,
-          "nullable": false,
           "unique": false,
           "length": null,
           "precision": null,
@@ -3612,45 +4127,45 @@
         },
         "p_mod_mute": {
           "name": "p_mod_mute",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "profile": {
           "name": "profile",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": null,
+          "default": "'main'",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "reason": {
           "name": "reason",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
           "length": null,
           "precision": null,
@@ -3661,10 +4176,27 @@
           "enumItems": [],
           "mappedType": "integer"
         },
+        "reported": {
+          "name": "reported",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
         "reporter_id": {
           "name": "reporter_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -3680,37 +4212,37 @@
         },
         "review_feedback": {
           "name": "review_feedback",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
-          "nullable": false,
+          "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "reviewed": {
           "name": "reviewed",
-          "type": "tinyint(1)",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": 3,
-          "scale": 0,
+          "precision": null,
+          "scale": null,
           "default": "false",
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "boolean"
+          "mappedType": "integer"
         },
         "reviewed_at": {
           "name": "reviewed_at",
@@ -3723,7 +4255,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "current_timestamp()",
+          "default": "current_timestamp",
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3731,8 +4263,8 @@
         },
         "reviewed_by_id": {
           "name": "reviewed_by_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -3740,19 +4272,36 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
           "mappedType": "integer"
         },
-        "world": {
-          "name": "world",
-          "type": "int",
+        "uuid": {
+          "name": "uuid",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "world": {
+          "name": "world",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
           "unique": false,
           "length": null,
           "precision": null,
@@ -3767,22 +4316,11 @@
       "indexes": [
         {
           "columnNames": [
-            "id"
+            "offence_id"
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
-          "primary": true,
-          "unique": true
-        },
-        {
-          "columnNames": [
-            "offence_id",
-            "offence_ip"
-          ],
-          "composite": true,
-          "constraint": true,
-          "keyName": "offence_report_offence_id_offence_ip_unique",
+          "keyName": "offence_report_offence_id_unique",
           "primary": false,
           "unique": true
         },
@@ -3815,24 +4353,31 @@
           "keyName": "offence_report_reviewed_by_id_index",
           "primary": false,
           "unique": false
+        },
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
         }
       ],
       "checks": [],
       "triggers": [],
       "foreignKeys": {
-        "offence_report_offence_id_offence_ip_foreign": {
+        "offence_report_offence_id_foreign": {
           "columnNames": [
-            "offence_id",
-            "offence_ip"
+            "offence_id"
           ],
-          "constraintName": "offence_report_offence_id_offence_ip_foreign",
+          "constraintName": "offence_report_offence_id_foreign",
           "localTableName": "offence_report",
           "referencedColumnNames": [
-            "id",
-            "ip"
+            "id"
           ],
           "referencedTableName": "offence",
-          "updateRule": "cascade",
           "deleteRule": "set null"
         },
         "offence_report_offender_id_foreign": {
@@ -3845,8 +4390,7 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "deleteRule": "set null"
         },
         "offence_report_reporter_id_foreign": {
           "columnNames": [
@@ -3857,9 +4401,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "offence_report_reviewed_by_id_foreign": {
           "columnNames": [
@@ -3871,10 +4413,775 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         }
       },
+      "comment": null
+    },
+    {
+      "name": "private_chat",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "coord": {
+          "name": "coord",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "message": {
+          "name": "message",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "recipient_id": {
+          "name": "recipient_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        },
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "private_chat_character_id_index",
+          "primary": false,
+          "unique": false
+        },
+        {
+          "columnNames": [
+            "recipient_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "private_chat_recipient_id_index",
+          "primary": false,
+          "unique": false
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "private_chat_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "private_chat_character_id_foreign",
+          "localTableName": "private_chat",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        },
+        "private_chat_recipient_id_foreign": {
+          "columnNames": [
+            "recipient_id"
+          ],
+          "constraintName": "private_chat_recipient_id_foreign",
+          "localTableName": "private_chat",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "public_chat",
+      "columns": {
+        "coord": {
+          "name": "coord",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "message": {
+          "name": "message",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "session_uuid": {
+          "name": "session_uuid",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {},
+      "comment": null
+    },
+    {
+      "name": "session",
+      "columns": {
+        "character_id": {
+          "name": "character_id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "ip": {
+          "name": "ip",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "profile": {
+          "name": "profile",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "'main'",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        },
+        "uid": {
+          "name": "uid",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "uuid": {
+          "name": "uuid",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "world": {
+          "name": "world",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "uuid",
+            "character_id"
+          ],
+          "composite": true,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        },
+        {
+          "columnNames": [
+            "character_id"
+          ],
+          "composite": false,
+          "constraint": false,
+          "keyName": "session_character_id_index",
+          "primary": false,
+          "unique": false
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {
+        "session_character_id_foreign": {
+          "columnNames": [
+            "character_id"
+          ],
+          "constraintName": "session_character_id_foreign",
+          "localTableName": "session",
+          "referencedColumnNames": [
+            "id"
+          ],
+          "referencedTableName": "character"
+        }
+      },
+      "comment": null
+    },
+    {
+      "name": "session_log",
+      "columns": {
+        "coord": {
+          "name": "coord",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "event": {
+          "name": "event",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "event_type": {
+          "name": "event_type",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "-1",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "session_uuid": {
+          "name": "session_uuid",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {},
+      "comment": null
+    },
+    {
+      "name": "session_wealth",
+      "columns": {
+        "character_items": {
+          "name": "character_items",
+          "type": "mediumtext",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "unknown"
+        },
+        "character_value": {
+          "name": "character_value",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "coord": {
+          "name": "coord",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "event_type": {
+          "name": "event_type",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": "-1",
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "recipient_items": {
+          "name": "recipient_items",
+          "type": "mediumtext",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "unknown"
+        },
+        "recipient_session": {
+          "name": "recipient_session",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "recipient_value": {
+          "name": "recipient_value",
+          "type": "integer",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": true,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        },
+        "session_uuid": {
+          "name": "session_uuid",
+          "type": "text",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "text"
+        },
+        "timestamp": {
+          "name": "timestamp",
+          "type": "datetime",
+          "unsigned": false,
+          "autoincrement": false,
+          "primary": false,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "collation": null,
+          "enumItems": [],
+          "mappedType": "datetime"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "composite": false,
+          "constraint": true,
+          "keyName": "primary",
+          "primary": true,
+          "unique": true
+        }
+      ],
+      "checks": [],
+      "triggers": [],
+      "foreignKeys": {},
       "comment": null
     },
     {
@@ -3916,8 +5223,8 @@
         },
         "created_by": {
           "name": "created_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -3942,7 +5249,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3950,8 +5257,8 @@
         },
         "hidden_by": {
           "name": "hidden_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -3959,7 +5266,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -3967,8 +5274,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -3984,25 +5291,25 @@
         },
         "post_decoration_class": {
           "name": "post_decoration_class",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
-          "default": "'NULL'",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "thread_id": {
           "name": "thread_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -4035,8 +5342,8 @@
         },
         "updated_by": {
           "name": "updated_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -4058,7 +5365,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         },
@@ -4115,9 +5422,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "ticketing_message_hidden_by_foreign": {
           "columnNames": [
@@ -4129,7 +5434,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "ticketing_message_thread_id_foreign": {
@@ -4141,9 +5445,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "ticketing_thread",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "ticketing_thread"
         },
         "ticketing_message_updated_by_foreign": {
           "columnNames": [
@@ -4154,9 +5456,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         }
       },
       "comment": null
@@ -4166,8 +5466,8 @@
       "columns": {
         "account_id": {
           "name": "account_id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -4200,8 +5500,8 @@
         },
         "created_by": {
           "name": "created_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -4226,7 +5526,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -4234,8 +5534,8 @@
         },
         "hidden_by": {
           "name": "hidden_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -4243,7 +5543,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -4251,8 +5551,8 @@
         },
         "id": {
           "name": "id",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
@@ -4277,7 +5577,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -4285,8 +5585,8 @@
         },
         "locked_by": {
           "name": "locked_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": true,
@@ -4294,7 +5594,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -4302,7 +5602,7 @@
         },
         "message_count": {
           "name": "message_count",
-          "type": "int",
+          "type": "integer",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
@@ -4328,7 +5628,7 @@
           "length": null,
           "precision": null,
           "scale": null,
-          "default": "NULL",
+          "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
@@ -4336,20 +5636,20 @@
         },
         "title": {
           "name": "title",
-          "type": "varchar(255)",
+          "type": "text",
           "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
           "unique": false,
-          "length": 255,
+          "length": null,
           "precision": null,
           "scale": null,
           "default": null,
           "comment": null,
           "collation": null,
           "enumItems": [],
-          "mappedType": "string"
+          "mappedType": "text"
         },
         "updated_at": {
           "name": "updated_at",
@@ -4370,8 +5670,8 @@
         },
         "updated_by": {
           "name": "updated_by",
-          "type": "int",
-          "unsigned": true,
+          "type": "integer",
+          "unsigned": false,
           "autoincrement": false,
           "primary": false,
           "nullable": false,
@@ -4393,7 +5693,7 @@
           ],
           "composite": false,
           "constraint": true,
-          "keyName": "PRIMARY",
+          "keyName": "primary",
           "primary": true,
           "unique": true
         },
@@ -4460,9 +5760,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "ticketing_thread_created_by_foreign": {
           "columnNames": [
@@ -4473,9 +5771,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         },
         "ticketing_thread_hidden_by_foreign": {
           "columnNames": [
@@ -4487,7 +5783,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "ticketing_thread_locked_by_foreign": {
@@ -4500,7 +5795,6 @@
             "id"
           ],
           "referencedTableName": "character",
-          "updateRule": "restrict",
           "deleteRule": "set null"
         },
         "ticketing_thread_updated_by_foreign": {
@@ -4512,9 +5806,7 @@
           "referencedColumnNames": [
             "id"
           ],
-          "referencedTableName": "character",
-          "updateRule": "restrict",
-          "deleteRule": "restrict"
+          "referencedTableName": "character"
         }
       },
       "comment": null

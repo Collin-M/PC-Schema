@@ -1,10 +1,11 @@
+/* eslint-disable indent */
 import { Collection } from '@mikro-orm/core';
 import { Entity, PrimaryKey, Property, OneToMany, ManyToMany } from '@mikro-orm/decorators/es';
 import { Character, ForumPermission } from '../SchemaExports.js';
 
 @Entity()
 export class ForumGroup {
-    @PrimaryKey({ unique: true, type: 'number' })
+    @PrimaryKey({ unique: true, type: 'number', autoincrement: true })
     id!: number;
 
     @Property({ type: 'number', default: 0 })

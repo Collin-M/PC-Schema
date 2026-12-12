@@ -1,9 +1,10 @@
+/* eslint-disable indent */
 import { Entity, ManyToOne, PrimaryKey, Property } from '@mikro-orm/decorators/es';
 import { Character, TicketingThread } from '../SchemaExports.js';
 
 @Entity()
 export class TicketingMessage {
-    @PrimaryKey({ unique: true, type: 'number' })
+    @PrimaryKey({ unique: true, type: 'number', autoincrement: true })
     id!: number;
 
     @Property({ type: 'string', nullable: true })
