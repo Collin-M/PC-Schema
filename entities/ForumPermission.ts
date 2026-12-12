@@ -1,9 +1,10 @@
+/* eslint-disable indent */
 import { Entity, PrimaryKey, Property, ManyToOne } from '@mikro-orm/decorators/es';
 import { Forum, ForumGroup } from '../SchemaExports.js';
 
 @Entity()
 export class ForumPermission {
-    @PrimaryKey({ unique: true, type: 'number' })
+    @PrimaryKey({ unique: true, type: 'number', autoincrement: true })
     id!: number;
 
     @ManyToOne(() => Forum)

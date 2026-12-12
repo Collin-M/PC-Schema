@@ -1,10 +1,11 @@
+/* eslint-disable indent */
 import { Entity, ManyToOne, OneToOne, PrimaryKey, Property } from '@mikro-orm/decorators/es';
 import { Character, OffenceAppeal, OffenceReport } from '../SchemaExports.js';
 
 // This is a mildly chonky table, a mid-chonk, lil chonker, just a lil mildly chonky guy
 @Entity()
 export class Offence {
-    @PrimaryKey({ primary: true, unique: true, type: 'bigint' })
+    @PrimaryKey({ unique: true, type: 'bigint' })
     id!: bigint;
 
     @Property({ type: 'int', default: 2 })
@@ -31,7 +32,7 @@ export class Offence {
     @Property({ type: 'smallint' })
     status!: number;
 
-    @Property({ primary: true, type: 'string', length: 255 })
+    @Property({ type: 'string', length: 255 })
     ip!: string;
 
     @OneToOne(() => OffenceReport, (report: OffenceReport) => report.offence, { mappedBy: 'offence', nullable: true })
